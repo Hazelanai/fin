@@ -1,0 +1,105 @@
+=====================================
+Carrera 1
+Fecha: Sun Nov 23 11:23:28 2025
+Ganador: Sofi
+
+Orden de llegada:
+1#: Sofi
+2#: Hazel
+=====================================
+
+=====================================
+Carrera 2
+Fecha: Sun Nov 23 11:23:42 2025
+Ganador: Hazel
+
+Orden de llegada:
+1#: Hazel
+2#: Sofi
+=====================================
+
+=====================================
+Carrera 3
+Fecha: Sun Nov 23 11:23:54 2025
+Ganador: Hazel
+
+Orden de llegada:
+1#: Hazel
+2#: Sofi
+=====================================
+
+=====================================
+Carrera 4
+Fecha: Sun Nov 23 11:24:02 2025
+Ganador: Sofi
+
+Orden de llegada:
+1#: Sofi
+2#: Hazel
+=====================================
+
+=====================================
+Carrera 5
+Fecha: Sun Nov 23 11:25:03 2025
+Ganador: Cris
+
+Orden de llegada:
+1#: Cris
+2#: Hazel
+3#: Ema
+4#: hugo
+5#: Sofi
+=====================================
+
+=====================================
+Carrera 6
+Fecha: Sun Nov 23 11:25:14 2025
+Ganador: Ema
+
+Orden de llegada:
+1#: Ema
+2#: Sofi
+3#: Hazel
+4#: hugo
+5#: Cris
+=====================================
+
+=====================================
+Carrera 7
+Fecha: Sun Nov 23 11:25:23 2025
+Ganador: Hazel
+
+Orden de llegada:
+1#: Hazel
+2#: hugo
+3#: Ema
+4#: Sofi
+5#: Cris
+=====================================
+
+=====================================
+Carrera 8
+Fecha: Sun Nov 23 11:25:35 2025
+Ganador: Hazel
+
+Orden de llegada:
+1#: Hazel
+2#: hugo
+3#: Sofi
+4#: Cris
+5#: Ema
+=====================================
+
+=====================================
+Carrera 9
+Fecha: Sun Nov 23 11:25:42 2025
+Ganador: Ema
+
+Orden de llegada:
+1#: Ema
+2#: Sofi
+3#: Cris
+4#: hugo
+5#: Hazel
+=====================================
+
